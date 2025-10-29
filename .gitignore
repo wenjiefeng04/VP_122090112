@@ -1,0 +1,6 @@
+# ignore big data folders
+Dataset/
+Model/
+logs/
+.vscode-remote-containers/
+.vscode-server/
