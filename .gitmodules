@@ -1,0 +1,4 @@
+[submodule "qwen3_omni/vllm"]
+	path = qwen3_omni/vllm
+	url = https://github.com/wangxiongts/vllm.git
+	branch = qwen3_omni
